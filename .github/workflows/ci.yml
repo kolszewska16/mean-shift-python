@@ -40,7 +40,7 @@ jobs:
 
   tests-advanced:
     name: Advanced tests (py${{ matrix.python-version }})
-    if:: ${{ vars.RUN_TESTS == 'true' }}
+    if: ${{ vars.RUN_TESTS == 'true' }}
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
