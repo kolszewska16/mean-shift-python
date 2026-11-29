@@ -1,10 +1,10 @@
 """Shared fixtures for basic tests."""
 
-import numpy as np
 import pytest
+
 from data_generator import make_blobs_2d
 
-TWO_BLOB_CENTERS = [[0, 0], [7, 7]]
+TWO_BLOB_CENTERS = [[0, 0], [5, 5]]
 THREE_BLOB_CENTERS = [[0, 0], [5, 5], [0, 6]]
 
 @pytest.fixture

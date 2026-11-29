@@ -2,6 +2,7 @@
 
 import numpy as np
 
+
 def make_blobs_2d(centers, n_per_blob=50, std=0.5, seed=None):
     """Return (X, y): 2D points drawn from a normal distribution around the
     given centers, plus the true cluster labels."""

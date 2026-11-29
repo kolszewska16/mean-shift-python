@@ -2,7 +2,9 @@
 
 import numpy as np
 import pytest
+
 from data_generator import make_blobs_2d
+
 
 def test_shapes_and_labels():
     X, y = make_blobs_2d([[0, 0], [5, 5]], n_per_blob=30, seed=1)
