@@ -14,7 +14,7 @@ def test_shift_point_flat_is_mean_of_neighbours():
     assert new[0] == pytest.approx(0.5)
 
 def test_shift_point_symmetric_data_returns_center():
-    X = np.array([-1.0], [1.0])
+    X = np.array([[-1.0], [1.0]])
     assert shift_point(np.array([0.0]), X, 1.0, gaussian_kernel)[0] == pytest.approx(0.0)
 
 def test_shift_point_single_point_is_fixed_point():
