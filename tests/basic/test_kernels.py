@@ -1,5 +1,6 @@
 import numpy as np
 import pytest
+
 from meanshift import flat_kernel, gaussian_kernel
 
 

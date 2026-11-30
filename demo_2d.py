@@ -1,7 +1,8 @@
-import numpy as np
 import matplotlib.pyplot as plt
+import numpy as np
+
 from data_generator import make_blobs_2d
-from meanshift import mean_shift, gaussian_kernel
+from meanshift import gaussian_kernel, mean_shift
 
 
 def generate_separated_centers(
