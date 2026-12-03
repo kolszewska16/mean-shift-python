@@ -1,5 +1,4 @@
 """Basic behavior of fit() on simple data."""
-"""Podstawowe zachowanie mean_shift() na prostych danych."""
 
 import numpy as np
 
