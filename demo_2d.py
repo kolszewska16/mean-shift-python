@@ -44,7 +44,7 @@ def main():
     X, _ = make_blobs_2d(true_centers, n_per_blob=80, std=1.3, seed=None)
 
     # 3. Compare two different bandwidth values side by side
-    bandwidths = [1.1, 2.3]
+    bandwidths = [1.1, 2.4]
     fig, axes = plt.subplots(1, 2, figsize=(14, 6), sharex=True, sharey=True)
 
     for ax, bw in zip(axes, bandwidths):
